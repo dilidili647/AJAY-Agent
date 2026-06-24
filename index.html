@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJAY UPI Platform</title>
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- 外部CSS文件 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top-bar">
+    <div class="scroll-text">
+        AJAY UPI — Trusted Earning Platform • Personal Reward + Team Bonus • Free To Join
+    </div>
+</div>
+<div class="hero-wrapper">
+    <div class="hero-box">
+        <!-- 已替换为图片标签，删除video -->
+         <video class="hero-video" autoplay muted loop playsinline>
+            <source src="background.mp4" type="video/mp4">
+        </video>
+        <div class="hero-text">
+            <h1 class="logo">AJAY UPI</h1>
+            <p class="slogan">Earn Rewards By Building Your Team</p>
+            <p class="cashback">Personal Rebate + Exclusive Team Income</p>
+        </div>
+        <div class="scroll-indicator" onclick="scrollToForm()">
+            <span class="hero-btn">Join Now</span>
+        </div>
+    </div>
+</div>
+
+<!-- 收益权益板块 -->
+<div class="bonus-section">
+    <h2 class="title">Earning Benefits</h2>
+    <div style="text-align:center;">
+        <div class="card green">
+            <h3>What you get</h3>
+            <ul>
+                <li>✅ <strong>𝗨𝗽 𝘁𝗼 𝟰.𝟱% 𝗽𝗲𝗿𝘀𝗼𝗻𝗮𝗹 𝗿𝗲𝘄𝗮𝗿𝗱</strong> on your own activity</li>
+                <li>✅ <strong>𝗘𝘅𝘁𝗿𝗮 𝟬.𝟱% 𝗳𝗿𝗼𝗺 𝘆𝗼𝘂𝗿 𝘁𝗲𝗮𝗺'𝘀 𝗮𝗰𝘁𝗶𝘃𝗶𝘁𝘆</strong></li>
+                <li>✅ <strong>𝗕𝗼𝗻𝘂𝘀</strong> for helping new users get started</li>
+                <li>✅ <strong>𝗧𝗲𝗮𝗺 𝗽𝗲𝗿𝗳𝗼𝗿𝗺𝗮𝗻𝗰𝗲 𝗯𝗼𝗻𝘂𝘀</strong> when your group hits targets</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Your role</h3>
+            <ul>
+                <li>• <strong>𝗜𝗻𝘃𝗶𝘁𝗲 𝗽𝗲𝗼𝗽𝗹𝗲</strong> — online AND offline — to join the AJAY UPI platform.</li>
+                <li>• <strong>𝗛𝗲𝗹𝗽 𝘁𝗵𝗲𝗺 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗲</strong> their first steps.</li>
+                <li>• <strong>𝗕𝘂𝗶𝗹𝗱 𝘆𝗼𝘂𝗿 𝘁𝗲𝗮𝗺</strong> and earn from their activity.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- 新增活动详情板块，放在表单上方 -->
+<div class="section">
+    <h2 class="title">Campaign Details</h2>
+    <div style="text-align:center;">
+        <div class="card" style="width:100%;margin:0;">
+            <h3>How the campaign works</h3>
+            <p style="margin-top:12px;line-height:1.7;">
+                This exclusive official campaign is only open for users who can invite and build teams. All earnings are generated through personal activity and valid team expansion. No passive earnings for individual-only users. 100% free to join, zero investment and zero risk.
+            </p>
+            <ul style="margin-top:16px;">
+                <li>📌 Exclusive earning qualification — income available only for users with invitation ability</li>
+                <li>📌 Instant personal rebates from your daily valid UPI transactions</li>
+                <li>📌 Core team commission — stable extra income from your invited users’ activity</li>
+                <li>📌 Hierarchical team bonuses upgraded with your team scale and performance</li>
+                <li>📌 Unlimited income ceiling based on continuous team expansion</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div id="form" class="form-section">
+    <div class="form-card">
+        <h2>Submit Form & Join Group For Full Details</h2>
+        <input type="text" id="username" placeholder="Full Name">
+        <span class="error-text"></span>
+        <input type="tel" id="userphone" placeholder="10-Digit Mobile Number">
+        <span class="error-text" id="phoneError"></span>
+        <input type="email" id="useremail" placeholder="Email Address">
+        <span class="error-text" id="emailError"></span>
+        <button class="submit-btn" id="submitBtn" onclick="submitData()">Submit & Get Full Campaign Details</button>
+    </div>
+</div>
+
+<footer>© 2026 AJAY UPI Platform | Official Partner Campaign</footer>
+<div class="modal-overlay" id="successModal">
+    <div class="modal-box">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <button class="modal-btn" id="goToTgBtn">Join Now</button>
+    </div>
+</div>
+<!-- 外部JS文件放body末尾，保证DOM加载完成再执行 -->
+<script src="form.js"></script>
+</body>
+</html>
